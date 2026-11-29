@@ -1,0 +1,14 @@
+command_id: D016.1EC60E80.22EE57|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_FUEL_LOW_P: 1165.4
+  response: 1EC60E800562EE572D86
+- expected_values:
+    XC40_FUEL_LOW_P: 1202.5
+  response: 1EC60E800562EE572EF9
+- expected_values:
+    XC40_FUEL_LOW_P: 1230.8
+  response: 1EC60E800562EE573014
+- expected_values:
+    XC40_FUEL_LOW_P: 1263.1
+  response: 1EC60E800562EE573157

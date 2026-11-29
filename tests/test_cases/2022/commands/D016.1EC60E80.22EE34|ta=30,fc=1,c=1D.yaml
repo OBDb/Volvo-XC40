@@ -1,0 +1,32 @@
+command_id: D016.1EC60E80.22EE34|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_AC_P: 12552
+  response: 1EC60E800562EE341884
+- expected_values:
+    XC40_AC_P: 12642
+  response: 1EC60E800562EE3418B1
+- expected_values:
+    XC40_AC_P: 15100
+  response: 1EC60E800562EE341D7E
+- expected_values:
+    XC40_AC_P: 16022
+  response: 1EC60E800562EE341F4B
+- expected_values:
+    XC40_AC_P: 16110
+  response: 1EC60E800562EE341F77
+- expected_values:
+    XC40_AC_P: 16756
+  response: 1EC60E800562EE3420BA
+- expected_values:
+    XC40_AC_P: 16912
+  response: 1EC60E800562EE342108
+- expected_values:
+    XC40_AC_P: 17170
+  response: 1EC60E800562EE342189
+- expected_values:
+    XC40_AC_P: 17532
+  response: 1EC60E800562EE34223E
+- expected_values:
+    XC40_AC_P: 17782
+  response: 1EC60E800562EE3422BB

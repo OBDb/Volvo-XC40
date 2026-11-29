@@ -1,0 +1,5 @@
+command_id: D016.1EC6AE80.224945|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.33
+  response: 1EC6AE8006624945030043

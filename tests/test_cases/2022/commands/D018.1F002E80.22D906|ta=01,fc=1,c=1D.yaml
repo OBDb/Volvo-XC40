@@ -1,0 +1,7 @@
+command_id: D018.1F002E80.22D906|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_ODO_LAST_SERVICE: 54918
+  response: |-
+    1F002E80100C62D90600D686
+    1F002E802107638104054F00

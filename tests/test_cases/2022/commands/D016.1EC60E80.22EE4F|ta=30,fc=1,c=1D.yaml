@@ -1,0 +1,32 @@
+command_id: D016.1EC60E80.22EE4F|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.5465
+  response: 1EC60E800562EE4F0C15
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.557
+  response: 1EC60E800562EE4F0C2A
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.565
+  response: 1EC60E800562EE4F0C3A
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.5745
+  response: 1EC60E800562EE4F0C4D
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.577
+  response: 1EC60E800562EE4F0C52
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.587
+  response: 1EC60E800562EE4F0C66
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.589
+  response: 1EC60E800562EE4F0C6A
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.593
+  response: 1EC60E800562EE4F0C72
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.598
+  response: 1EC60E800562EE4F0C7C
+- expected_values:
+    XC40_FUEL_HIGH_P: 1.602
+  response: 1EC60E800562EE4F0C84
