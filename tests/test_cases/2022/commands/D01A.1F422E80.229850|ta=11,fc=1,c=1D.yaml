@@ -1,0 +1,26 @@
+command_id: D01A.1F422E80.229850|ta=11,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 39.2
+  response: 1F422E8006629850018800
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 39.7
+  response: 1F422E8006629850018D00
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 40
+  response: 1F422E8006629850019000
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 40.5
+  response: 1F422E8006629850019500
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 40.9
+  response: 1F422E8006629850019900
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 41.3
+  response: 1F422E8006629850019D00
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 42
+  response: 1F422E800662985001A400
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 42.7
+  response: 1F422E800662985001AB00
