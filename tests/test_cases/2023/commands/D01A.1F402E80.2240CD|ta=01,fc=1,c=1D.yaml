@@ -4,5 +4,5 @@ test_cases:
     XC40_BAT_V: 12.15
   response: 1F402E80056240CD011E
 - expected_values:
-    XC40_BAT_V: 15.175
-  response: 1F402E80056240CD0197
+    XC40_BAT_V: 15.225
+  response: 1F402E80056240CD0199
