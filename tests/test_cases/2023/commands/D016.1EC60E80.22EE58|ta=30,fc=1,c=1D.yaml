@@ -7,8 +7,8 @@ test_cases:
     XC40_EOT: 59.66
   response: 1EC60E800562EE580D00
 - expected_values:
-    XC40_EOT: 289.96
-  response: 1EC60E800562EE5815FF
+    XC40_EOT: 136.36
+  response: 1EC60E800562EE580FFF
 - expected_values:
     XC40_EOT: 573.16
   response: 1EC60E800562EE58210F
