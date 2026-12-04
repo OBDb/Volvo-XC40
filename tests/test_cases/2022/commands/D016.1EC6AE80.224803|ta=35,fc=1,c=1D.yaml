@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     XC40_HVBAT_V: 4.12
   response: 1EC6AE8005624803019C
+- expected_values:
+    XC40_HVBAT_V: 4.33
+  response: 1EC6AE800562480301B1
+- expected_values:
+    XC40_HVBAT_V: 4.34
+  response: 1EC6AE800562480301B2
+- expected_values:
+    XC40_HVBAT_V: 4.35
+  response: 1EC6AE800562480301B3
+- expected_values:
+    XC40_HVBAT_V: 4.36
+  response: 1EC6AE800562480301B4
+- expected_values:
+    XC40_HVBAT_V: 4.37
+  response: 1EC6AE800562480301B5
+- expected_values:
+    XC40_HVBAT_V: 4.38
+  response: 1EC6AE800562480301B6
