@@ -66,6 +66,8 @@ supported_commands_by_ecu:
   - DB33.0151:FUEL_TYP
   - DB33.015B:BAT_SOC
 unsupported_commands_by_ecu:
+  "7E0":
+  - 7E0.010D:VSS
   "D016":
   - D016.1EC60E80.22033E|ta=30,fc=1,c=1D,f=-2022:XC40_BOOST_AIR_P_AFTER
   - D016.1EC60E80.220341|ta=30,fc=1,c=1D,f=-2022:XC40_BOOST_AIR_T
