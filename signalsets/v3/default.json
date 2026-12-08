@@ -225,6 +225,10 @@
   "signals": [
     {"id": "XC40_12V_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 16, "max": 4294, "mul": 1024, "div": 15625, "unit": "percent" }, "name": "12V battery state of charge"}
   ]},
+{ "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "DD01"}, "freq": 30,
+  "signals": [
+    {"id": "XC40_TOT_DIST", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Total distance"}
+  ]},
 { "hdr": "D016", "rax": "1EC6EE80", "pri": "1D", "tst": "37", "fcm1": true, "dbg": true, "cmd": {"22": "EE09"}, "freq": 0.25,
   "signals": [
     {"id": "XC40_ERAD_CALC_TQ_D016", "path": "Engine", "fmt": { "len": 16, "max": 253952, "min": -8188, "mul": 4, "add": -8188, "unit": "newtonMeters" }, "name": "ERAD calculated torque"}
