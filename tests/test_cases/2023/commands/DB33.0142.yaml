@@ -7,8 +7,8 @@ test_cases:
     VPWR: 12.54
   response: 18DAF11004414230FC
 - expected_values:
-    VPWR: 14.08
-  response: 18DAF1100441423700
+    VPWR: 12.8
+  response: 18DAF1100441423200
 - expected_values:
     VPWR: 15.62
   response: 18DAF1100441423D04
