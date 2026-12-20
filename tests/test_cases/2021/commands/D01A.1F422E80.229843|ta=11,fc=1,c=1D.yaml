@@ -7,5 +7,5 @@ test_cases:
     XC40_INTERIOR_T: 22.4
   response: 1F422E800562984367FC
 - expected_values:
-    XC40_INTERIOR_T: 24.8
-  response: 1F422E80056298436A3C
+    XC40_INTERIOR_T: 26.4
+  response: 1F422E80056298436CC8

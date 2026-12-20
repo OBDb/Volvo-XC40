@@ -4,5 +4,5 @@ test_cases:
     XC40_BAT_CURRENT: 1.1875
   response: 1F402E80056240902013
 - expected_values:
-    XC40_BAT_CURRENT: 2.875
-  response: 1F402E8005624090202E
+    XC40_BAT_CURRENT: 4.25
+  response: 1F402E80056240902044
