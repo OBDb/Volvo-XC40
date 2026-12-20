@@ -4,11 +4,5 @@ test_cases:
     XC40_TOT_DIST: 160362
   response: 1EC6EE800662DD0102726A
 - expected_values:
-    XC40_TOT_DIST: 160363
-  response: 1EC6EE800662DD0102726B
-- expected_values:
-    XC40_TOT_DIST: 160374
-  response: 1EC6EE800662DD01027276
-- expected_values:
-    XC40_TOT_DIST: 160375
-  response: 1EC6EE800662DD01027277
+    XC40_TOT_DIST: 160409
+  response: 1EC6EE800662DD01027299

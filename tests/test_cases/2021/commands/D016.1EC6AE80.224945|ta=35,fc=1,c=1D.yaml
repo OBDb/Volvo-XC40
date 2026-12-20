@@ -22,5 +22,11 @@ test_cases:
     XC40_HVBAT_MAX_T: -49.35
   response: 1EC6AE8006624945300041
 - expected_values:
+    XC40_HVBAT_MAX_T: -49.34
+  response: 1EC6AE8006624945300042
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.33
+  response: 1EC6AE8006624945300043
+- expected_values:
     XC40_HVBAT_MAX_T: -49.39
   response: 1EC6AE800662494532003D
