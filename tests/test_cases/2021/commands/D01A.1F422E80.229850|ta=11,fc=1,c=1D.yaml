@@ -1,0 +1,11 @@
+command_id: D01A.1F422E80.229850|ta=11,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 39.9
+  response: 1F422E8006629850018F00
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 50.5
+  response: 1F422E800662985001F900
+- expected_values:
+    XC40_HEAT_EXCHANGER_T: 52.7
+  response: 1F422E8006629850020F00

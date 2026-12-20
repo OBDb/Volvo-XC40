@@ -1,0 +1,8 @@
+command_id: D016.1EC6AE80.224803|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_HVBAT_V: 4.13
+  response: 1EC6AE8005624803019D
+- expected_values:
+    XC40_HVBAT_V: 4.27
+  response: 1EC6AE800562480301AB

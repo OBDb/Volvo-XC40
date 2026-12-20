@@ -1,0 +1,23 @@
+command_id: D01A.1F402E80.224028|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_BAT_ST_CHG: 95.4
+  response: 1F402E800562402803BA
+- expected_values:
+    XC40_BAT_ST_CHG: 95.5
+  response: 1F402E800562402803BB
+- expected_values:
+    XC40_BAT_ST_CHG: 95.6
+  response: 1F402E800562402803BC
+- expected_values:
+    XC40_BAT_ST_CHG: 95.7
+  response: 1F402E800562402803BD
+- expected_values:
+    XC40_BAT_ST_CHG: 95.9
+  response: 1F402E800562402803BF
+- expected_values:
+    XC40_BAT_ST_CHG: 96
+  response: 1F402E800562402803C0
+- expected_values:
+    XC40_BAT_ST_CHG: 96.1
+  response: 1F402E800562402803C1
