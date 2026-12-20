@@ -1,6 +1,15 @@
 command_id: D01A.1F402E80.224028|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
+    XC40_BAT_ST_CHG: 95.1
+  response: 1F402E800562402803B7
+- expected_values:
+    XC40_BAT_ST_CHG: 95.2
+  response: 1F402E800562402803B8
+- expected_values:
+    XC40_BAT_ST_CHG: 95.3
+  response: 1F402E800562402803B9
+- expected_values:
     XC40_BAT_ST_CHG: 95.4
   response: 1F402E800562402803BA
 - expected_values:

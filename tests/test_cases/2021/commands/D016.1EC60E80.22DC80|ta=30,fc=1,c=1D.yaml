@@ -16,6 +16,9 @@ test_cases:
     XC40_WASTEGATE_POS: 40
   response: 1EC60E800462DC8066
 - expected_values:
+    XC40_WASTEGATE_POS: 52.54902
+  response: 1EC60E800462DC8086
+- expected_values:
     XC40_WASTEGATE_POS: 60
   response: 1EC60E800462DC8099
 - expected_values:
