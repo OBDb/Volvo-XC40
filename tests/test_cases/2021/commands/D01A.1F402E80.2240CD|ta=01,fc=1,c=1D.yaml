@@ -1,6 +1,15 @@
 command_id: D01A.1F402E80.2240CD|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
+    XC40_BAT_V: 14.4
+  response: 1F402E80056240CD0178
+- expected_values:
+    XC40_BAT_V: 14.45
+  response: 1F402E80056240CD017A
+- expected_values:
+    XC40_BAT_V: 14.475
+  response: 1F402E80056240CD017B
+- expected_values:
     XC40_BAT_V: 14.55
   response: 1F402E80056240CD017E
 - expected_values:
