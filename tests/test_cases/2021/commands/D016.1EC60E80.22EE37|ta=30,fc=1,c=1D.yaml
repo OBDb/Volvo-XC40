@@ -1,0 +1,17 @@
+command_id: D016.1EC60E80.22EE37|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_EOP: 17827
+  response: 1EC60E800762EE3745A38F13
+- expected_values:
+    XC40_EOP: 17827
+  response: 1EC60E800762EE3745A3F9BE
+- expected_values:
+    XC40_EOP: 17837
+  response: 1EC60E800762EE3745AD09CE
+- expected_values:
+    XC40_EOP: 17852
+  response: 1EC60E800762EE3745BC81E8
+- expected_values:
+    XC40_EOP: 17876
+  response: 1EC60E800762EE3745D47765

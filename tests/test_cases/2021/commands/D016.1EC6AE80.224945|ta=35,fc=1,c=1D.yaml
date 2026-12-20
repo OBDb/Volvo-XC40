@@ -1,0 +1,23 @@
+command_id: D016.1EC6AE80.224945|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.39
+  response: 1EC6AE800662494501003D
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.37
+  response: 1EC6AE800662494501003F
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.35
+  response: 1EC6AE8006624945010041
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.38
+  response: 1EC6AE800662494530003E
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.37
+  response: 1EC6AE800662494530003F
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.35
+  response: 1EC6AE8006624945300041
+- expected_values:
+    XC40_HVBAT_MAX_T: -49.39
+  response: 1EC6AE800662494532003D
