@@ -1,8 +1,8 @@
 command_id: D016.1EC6AE80.224802|ta=35,fc=1,c=1D
 test_cases:
 - expected_values:
-    XC40_HVBAT_CURRENT: 0.18
-  response: 1EC6AE8006624802000903
+    XC40_HVBAT_CURRENT: 0.16
+  response: 1EC6AE8006624802000803
 - expected_values:
     XC40_HVBAT_CURRENT: 5.1
   response: 1EC6AE800662480200FF03
